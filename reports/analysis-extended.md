@@ -1,10 +1,10 @@
 ## 🔮 Predicciones
 
 ⚠️ **Tendencia de degradación detectada** (LOW risk)
-- Pendiente: +0.5ms/corrida
-- P95 actual: 22.0ms
-- Días hasta WARN: ~1556
-- Días hasta FAIL: ~2956
+- Pendiente: +0.75ms/corrida
+- P95 actual: 27.0ms
+- Días hasta WARN: ~1030
+- Días hasta FAIL: ~1964
 - Confianza: 80%
 
 
@@ -13,10 +13,10 @@
   "predictions": {
     "prediction": "DEGRADATION_TREND",
     "confidence": 80,
-    "slope_ms_per_run": 0.5,
-    "current_p95": 22.0,
-    "days_to_warn": 1556,
-    "days_to_fail": 2956,
+    "slope_ms_per_run": 0.75,
+    "current_p95": 27.0,
+    "days_to_warn": 1030,
+    "days_to_fail": 1964,
     "risk_level": "LOW"
   },
   "recommendations": [],
@@ -27,5 +27,5 @@
     "confidence": 0,
     "evidence": []
   },
-  "timestamp": "2026-12-03T15:23:30.626848"
+  "timestamp": "2026-12-04T21:17:14.406725"
 }
