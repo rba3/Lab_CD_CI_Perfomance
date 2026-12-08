@@ -8,8 +8,8 @@
   "predictions": {
     "prediction": "STABLE",
     "confidence": 0,
-    "slope_ms_per_run": -0.25,
-    "current_p95": 20.0,
+    "slope_ms_per_run": -0.5,
+    "current_p95": 17.0,
     "days_to_warn": null,
     "days_to_fail": null,
     "risk_level": "LOW"
@@ -22,5 +22,5 @@
     "confidence": 0,
     "evidence": []
   },
-  "timestamp": "2026-12-06T21:01:17.526354"
+  "timestamp": "2026-12-08T02:42:17.381802"
 }
