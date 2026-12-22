@@ -2,23 +2,14 @@
 
 ✓ STABLE
 
-## 🎯 Causa Raíz Identificada
-
-**Latencia inconsistente (outliers)**
-- Causa probable: Spikes de latencia, posible GC o context switching
-- Confianza: 75%
-- Evidencia:
-  - p50 (15.0ms) mucho menor que p95 (58.0ms)
-  - Diferencia de 3x+ indica distribución anómala
-
 
 <!-- JSON Analysis -->
 {
   "predictions": {
     "prediction": "STABLE",
     "confidence": 0,
-    "slope_ms_per_run": -2.5,
-    "current_p95": 58.0,
+    "slope_ms_per_run": -2.0,
+    "current_p95": 27.0,
     "days_to_warn": null,
     "days_to_fail": null,
     "risk_level": "LOW"
@@ -26,13 +17,10 @@
   "recommendations": [],
   "correlations": {},
   "root_cause": {
-    "issue": "Latencia inconsistente (outliers)",
-    "root_cause": "Spikes de latencia, posible GC o context switching",
-    "confidence": 75,
-    "evidence": [
-      "p50 (15.0ms) mucho menor que p95 (58.0ms)",
-      "Diferencia de 3x+ indica distribuci\u00f3n an\u00f3mala"
-    ]
+    "issue": null,
+    "root_cause": null,
+    "confidence": 0,
+    "evidence": []
   },
-  "timestamp": "2026-12-21T21:22:33.247101"
+  "timestamp": "2026-12-22T19:43:59.767790"
 }
